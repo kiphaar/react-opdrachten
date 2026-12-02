@@ -1,4 +1,5 @@
 import Movie from "./Movie";
+import data from '../data.js'
 
 const MovieList = () => {
     return (

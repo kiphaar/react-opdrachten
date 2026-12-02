@@ -2,7 +2,7 @@ import './App.css'
 import Movie from './components/Movie'
 import Navbar from './components/Navbar'
 import MovieList from './components/MovieList'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 function App() {
   
@@ -25,8 +25,14 @@ function App() {
   function changeNumber(){
       setNumber(number + 1 )
   }
+          const [count, setCount] = useState(0)
+          
 
-  return (
+          useEffect(() => {
+            setCount(count + 1);
+          }, []);
+
+  return ( 
     <>
 
     {book.map((poop) => (
@@ -34,8 +40,7 @@ function App() {
     ))}
 
 
-
-
+      <h2>{count}</h2>
       <Navbar/>
       <h1>Hello niggers</h1>
       <MovieList/>  
